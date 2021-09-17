@@ -16,7 +16,7 @@ Check what's going to be deployed. Terminal commands:
 
 `git pull`
 
-Visit [Circle CI main builds](https://app.circleci.com/pipelines/github/LBHackney-IT/repairs-hub-frontend?branch=main)
+Visit [Circle CI main success builds](https://app.circleci.com/pipelines/github/LBHackney-IT/repairs-hub-frontend?branch=main&status=success)
 
 Find the most recently deployed branch (ie all steps green) and copy the SHA. (see highlight, right of
 image)
