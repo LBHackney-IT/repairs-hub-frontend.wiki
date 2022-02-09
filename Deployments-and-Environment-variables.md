@@ -29,17 +29,17 @@ Do some careful checks if the correct variables are set for production, and a qu
 
 Terminal commands to help you know you what to check
 
-`git diff HEAD..<SHA> serverless.yml`
+`git diff <SHA>..HEAD serverless.yml`
 
 May contain references to feature flags. These should be checked in [Circle CI config](https://app.circleci.com/settings/project/github/LBHackney-IT/repairs-hub-frontend/environment-variables?return-to=https%3A%2F%2Fapp.circleci.com%2Fpipelines%2Fgithub%2FLBHackney-IT%2Frepairs-hub-frontend%3Fbranch%3Dmain) for the expected values . 
 
 Of course we may want to keep some features disabled on prod.
 
-`git diff HEAD..<SHA> .circleci/config.yml`
+`git diff <SHA>..HEAD .circleci/config.yml`
 
 May contain references to values stored in AWS parameter store. E.g. group names and other private variables only used by the Node backend. Check that production AWS parameter store has the right value for everything here.
 
-`git diff HEAD..<SHA> --name-status`
+`git diff <SHA>..HEAD --name-status`
 
 General summary of changes. Do a quick look and make sure we're not doing anything odd.
 
