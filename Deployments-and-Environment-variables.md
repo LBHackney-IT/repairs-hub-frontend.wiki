@@ -43,6 +43,12 @@ May contain references to values stored in AWS parameter store. E.g. group names
 
 General summary of changes. Do a quick look and make sure we're not doing anything odd.
 
+Check merged PRs
+
+`git log <SHA>..HEAD --oneline | grep Merge`
+
+You can skip all PRs that were merged to develop
+
 ### Deploying and rolling back
 
 Once happy with the above, visit [Circle CI main builds](https://app.circleci.com/pipelines/github/LBHackney-IT/repairs-hub-frontend?branch=main).
