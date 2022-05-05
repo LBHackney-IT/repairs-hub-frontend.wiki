@@ -1,6 +1,6 @@
 ### Environment Variables
 
-Note that we store environment variables in two places. Commands to help us find out what changed are further below.
+Note that we store environment variables for deployed environments in two places. Commands to help us find out what changed are further below.
 
 * AWS Parameter store - this contains every private (server) environment variable, e.g. group names, DRS secrets, etc. Referenced in `serverless.yml`.
 
